@@ -146,8 +146,10 @@ for size, batch in pairs:
 # ===== Step 4: Answer Your Manager's Question in One Sentence, in Big-O Terms =====
 
 # Your answer:
-# As the workload increases, its better to use a dict for a direct lookup because it runs faster. 
-# If the workload is small like the small or medium batch its better to use a list.
+# As the workload increases, its better to use a dict for a direct lookup because it runs faster. The lookup
+# time stays constant as the dataset grows. When doing repeated searches, it becomes more efficient.
+# If the workload is small like the small or medium batch its better to use a list. At 100000 records,
+# a linear search has significantly more records to check. 
 # 
 
 # ===== Step 5: Optional Stretch: Ask an AI How to Speed Up Your Linear Scan, Then Make It Prove It =====
